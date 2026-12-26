@@ -71,7 +71,7 @@ A Machine Learning project using regression algorithms to predict car prices and
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishika00005&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=ishika00005&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=ishika00005&theme=tokyonight&hide_border=true&hide_longest_streak=true" />
 
 </div>
 
