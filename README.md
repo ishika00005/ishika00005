@@ -13,7 +13,7 @@
 ## 🌟 About Me
 
 - 🎓 Computer Science Engineering student at ITER
-- 💻 Interested in Software Development and Web Development
+- 💻 Interested in Software Development ,Full-Stack Development
 - 🤖 Currently deepening my knowledge of Machine Learning, exploring algorithms, and building intelligent projects.
 - 🌱 Always learning and improving my technical skills
 - 🚀 Passionate about building practical applications
