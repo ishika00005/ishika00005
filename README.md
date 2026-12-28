@@ -25,20 +25,19 @@
 
 <div align="center">
 
-### 💻 Programming Languages
+### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=java,python,c" />
 
-### 🌐 Web Development
+### Web Development
 
 <img src="https://skillicons.dev/icons?i=html,css,js,django" />
 
-### 🤖 Machine Learning
+### Machine Learning & Data Science
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine_Learning-102A43?style=flat-square&logo=scikitlearn&logoColor=orange" />
+<img src="https://skillicons.dev/icons?i=python" />
 
-### 🗄️ Database & Tools
+### Database & Tools
 
 <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
 
@@ -50,50 +49,39 @@
 
 ### 🚗 Car Price Prediction
 
-<img src="https://img.shields.io/badge/Machine_Learning-blue?style=flat-square" />
-<img src="https://img.shields.io/badge/Regression-orange?style=flat-square" />
-<img src="https://img.shields.io/badge/Python-yellow?style=flat-square&logo=python&logoColor=black" />
-
 A Machine Learning project that predicts car prices using regression algorithms and compares model performance.
+
+**Technologies:** Python, Machine Learning, Regression
 
 ### 🔐 Phishing URL Detection Using Machine Learning
 
-<img src="https://img.shields.io/badge/Cybersecurity-red?style=flat-square" />
-<img src="https://img.shields.io/badge/Machine_Learning-blueviolet?style=flat-square" />
-<img src="https://img.shields.io/badge/Python-yellow?style=flat-square&logo=python&logoColor=black" />
-
 A cybersecurity project that detects phishing and legitimate URLs using URL features and classification algorithms.
+
+**Technologies:** Python, Machine Learning, Cybersecurity
 
 ### 🌦️ Weather Dashboard
 
-<img src="https://img.shields.io/badge/HTML-orange?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS-blue?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-yellow?style=flat-square&logo=javascript&logoColor=black" />
-
 A web application that displays weather information through a clean and user-friendly interface.
+
+**Technologies:** HTML, CSS, JavaScript
 
 ### 🛒 E-Commerce Website
 
-<img src="https://img.shields.io/badge/HTML-orange?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS-blue?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-yellow?style=flat-square&logo=javascript&logoColor=black" />
-
 An online shopping platform designed for browsing products through a user-friendly interface.
+
+**Technologies:** HTML, CSS, JavaScript
 
 ### 📅 Event Organizer Website
 
-<img src="https://img.shields.io/badge/HTML-orange?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS-blue?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-yellow?style=flat-square&logo=javascript&logoColor=black" />
-
 A website designed to organize, manage, and explore events.
+
+**Technologies:** HTML, CSS, JavaScript
 
 ### 🎓 Student Management System
 
-<img src="https://img.shields.io/badge/Java-orange?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Management_System-green?style=flat-square" />
-
 A Java-based application for managing student information and academic records.
+
+**Technologies:** Java
 
 ---
 
