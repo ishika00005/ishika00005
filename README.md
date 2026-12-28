@@ -1,81 +1,90 @@
+# 👋 Hi, I'm Ishika Kasta!
 
+<div align="center">
 
-# Ishika Kasta
+### 💻 Aspiring Developer | 🤖 Machine Learning Enthusiast
 
-### Computer Science Engineering Student | Aspiring Software Developer | ML Enthusiast
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Machine+Learning+Enthusiast;Web+Development+Learner;Building+Projects+and+Learning+Every+Day" />
 
-I'm a Computer Science Engineering student at **ITER, Bhubaneswar**, passionate about building practical software solutions and exploring emerging technologies.
-
-I enjoy learning through projects, solving problems, and continuously improving my technical skills.
-
----
-
-## About Me
-
-- 🎓 Pursuing B.Tech in Computer Science Engineering at ITER, Bhubaneswar
-- 💻 Interested in Software Development, Machine Learning, and Cybersecurity
-- 🌱 Currently strengthening my programming and development skills
-- 🚀 Focused on building practical and meaningful projects
+</div>
 
 ---
 
-## Technical Skills
+## 🌟 About Me
 
-**Programming Languages:** Java, Python, C
-
-**Web Development:** HTML, CSS, Django
-
-**Database:** MySQL
-
-**Machine Learning & Data Analysis:** Pandas, NumPy, Scikit-learn, Matplotlib
-
-**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+- 🎓 Computer Science Engineering student at ITER
+- 💻 Interested in Software Development ,Full-Stack Development
+- 🤖 Currently deepening my knowledge of Machine Learning, exploring algorithms, and building intelligent projects.
+- 🌱 Always learning and improving my technical skills
+- 🚀 Passionate about building practical applications
 
 ---
 
-## Featured Projects
+## 🛠️ Tech Stack
 
-### Phishing URL Detection using Machine Learning
+<div align="center">
 
-A machine learning project that classifies URLs as phishing or legitimate using URL-based features and classification algorithms.
+### Programming Languages
 
-### Car Price Prediction
+<img src="https://skillicons.dev/icons?i=java,python,c" />
 
-A machine learning project that predicts car prices based on relevant vehicle features.
+### Web Development
 
-### Weather Dashboard
+<img src="https://skillicons.dev/icons?i=html,css,django" />
 
-A web application that displays weather information through a user-friendly interface.
+### Machine Learning & Data Science
 
-### E-Commerce Website
+<img src="https://skillicons.dev/icons?i=python" />
 
-A web-based platform designed to provide an online shopping experience.
+### Database & Tools
 
-### Event Organizer Website
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
 
-A website designed to help users explore and manage events.
-
-### Student Management System
-
-A system for managing student-related information efficiently.
+</div>
 
 ---
 
-## GitHub Statistics
+## 🚀 My Projects
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=ishika00005&show_icons=true&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api?username=ishika00005\&show_icons=true\&theme=default\&hide_border=true)" alt="GitHub Statistics" /> \</p>
+### 🚗 Car Price Prediction
+A Machine Learning project using regression algorithms to predict car prices and compare model performance.
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ishika00005&layout=compact&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ishika00005\&layout=compact\&theme=default\&hide_border=true)" alt="Top Languages" /> \</p>
+🔐 Phishing URL Detection Using Machine Learning
+
+<img src="https://img.shields.io/badge/Domain-Cybersecurity-red?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Type-Machine%20Learning-blueviolet?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Language-Python-blue?style=for-the-badge"/>
+
+### 🌦️ Weather Dashboard
+A web application for displaying weather information.
+
+### 🛒 E-Commerce Website
+An online shopping platform with a user-friendly interface.
+
+### 📅 Event Organizer Website
+A website designed to organize and manage events.
+
+### 🎓 Student Management System
+A system for managing student information and records.
 
 ---
 
-## Currently Learning
+## 📊 GitHub Statistics
 
-- Data Structures and Algorithms
-- Machine Learning
-- Full-Stack Web Development
-- Cybersecurity Fundamentals
+<div align="center">
 
----
+<img src="https://github-readme-stats.vercel.app/api?username=ishika00005&show_icons=true&theme=tokyonight&hide_border=true" />
 
-*Always learning. Always building. Always improving.*
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishika00005&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=ishika00005&theme=tokyonight&hide_border=true&hide_longest_streak=true" />
+
+</div>
+
+### 💫 Developer Motto
+
+*"Code. Learn. Build. Repeat."*
+
+⭐ Thanks for visiting my profile! Let's connect and build something amazing.
+
+</div> actually this is my current profile add the project phising and car price prediction at the top
